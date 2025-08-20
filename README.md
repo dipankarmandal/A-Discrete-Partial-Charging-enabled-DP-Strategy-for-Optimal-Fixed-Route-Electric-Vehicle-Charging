@@ -1,0 +1,2 @@
+# A-Discrete-Partial-Charging-enabled-DP-Strategy-for-Optimal-Fixed-Route-Electric-Vehicle-Charging
+This codebase corresponds to the paper “A Discrete Partial Charging Enabled Dynamic Programming Strategy for Optimal Fixed-Route Electric Vehicle Charging”, accepted at EMSOFT 2025 and published in ACM Transactions on Embedded Computing Systems (TECS), DOI: https://doi.org/10.1145/3762188 . Please cite if helpful.
